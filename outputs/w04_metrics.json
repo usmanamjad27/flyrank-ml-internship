@@ -1,0 +1,74 @@
+{
+  "source": "SYNTHETIC stand-in (no HF_TOKEN found)",
+  "month": "2026-03",
+  "split_day": "2026-03-15",
+  "n_pages": 1200,
+  "n_eligible": 855,
+  "signal_staleness": {
+    "verdict": "MIXED",
+    "buckets": [
+      {
+        "stale_bucket": "0-90d",
+        "n": "119",
+        "median_growth": "-0.021",
+        "decline_rate": "0.252"
+      },
+      {
+        "stale_bucket": "91-180d",
+        "n": "119",
+        "median_growth": "-0.037",
+        "decline_rate": "0.227"
+      },
+      {
+        "stale_bucket": "181-365d",
+        "n": "218",
+        "median_growth": "-0.088",
+        "decline_rate": "0.326"
+      },
+      {
+        "stale_bucket": "365d+",
+        "n": "680",
+        "median_growth": "-0.258",
+        "decline_rate": "0.581"
+      }
+    ]
+  },
+  "signal_ctr_gap": {
+    "verdict": "CONFIRMED",
+    "buckets": [
+      {
+        "gap_bucket": "Q1 lowest",
+        "n": "300",
+        "mean_gap_h1": "-0.0255",
+        "mean_gap_h2": "-0.0233"
+      },
+      {
+        "gap_bucket": "Q2",
+        "n": "300",
+        "mean_gap_h1": "-0.0067",
+        "mean_gap_h2": "-0.0058"
+      },
+      {
+        "gap_bucket": "Q3",
+        "n": "299",
+        "mean_gap_h1": "0.0079",
+        "mean_gap_h2": "0.0075"
+      },
+      {
+        "gap_bucket": "Q4 highest",
+        "n": "300",
+        "mean_gap_h1": "0.0433",
+        "mean_gap_h2": "0.04"
+      }
+    ]
+  },
+  "weights": {
+    "p_stale": 0.0,
+    "p_ctr": 0.3,
+    "p_vol": 0.2
+  },
+  "action_counts": {
+    "REWRITE_TITLE_META": 544,
+    "REVIEW_MANUALLY": 311
+  }
+}
